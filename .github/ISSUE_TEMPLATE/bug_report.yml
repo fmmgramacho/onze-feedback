@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in Onze Fantasy is broken or behaving unexpectedly
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time — the more specific, the faster we can fix it.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see instead?
+      placeholder: "My FLEX player scored 12 points on the scoreboard but my matchup shows 0 for him."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we make it happen? Rough steps are fine.
+      placeholder: |
+        1. Open my league's matchup page
+        2. ...
+    validations:
+      required: false
+  - type: input
+    id: where
+    attributes:
+      label: Where in the app?
+      description: The page or screen (a URL path like /leagues/... is ideal).
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "iPhone 15 / Safari, or Windows 11 / Chrome"
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag and drop screenshots here. Please don't include passwords or sign-in links.
+    validations:
+      required: false
